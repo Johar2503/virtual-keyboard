@@ -1,0 +1,29 @@
+# Model file (large binary — downloaded automatically on first run)
+hand_landmarker.task
+
+# Sensitive files
+*.txt
+!requirements_air_keyboard.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+.venv/
+
+# Claude Code config
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
