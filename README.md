@@ -112,6 +112,25 @@ hand_landmarker.task            # auto-downloaded on first run (not tracked in g
 
 ---
 
+## Built With Claude AI
+
+This project was built entirely through **prompt engineering with [Claude](https://claude.ai)** (Anthropic's AI assistant) — no prior OpenCV or MediaPipe experience was needed.
+
+The development process was fully conversational:
+
+- Described the idea in plain English → Claude generated the initial implementation
+- Pasted errors back into the chat → Claude diagnosed and fixed them
+- Requested UI changes iteratively — raising the keyboard, adding two-hand support, adding the CLOSE button — each as a natural follow-up prompt
+- Asked for the GitHub setup, README, and even this section — all through conversation
+
+**What this demonstrates:**
+
+> Knowing *what* to build, *how* to describe it clearly, and *how* to iterate on AI output is a skill in itself — one that lets a single person ship projects that would otherwise require deep specialist knowledge.
+
+This is AI-native development: using Claude as a thought partner and coding engine, while the human drives the vision, tests the result, and makes the product decisions.
+
+---
+
 ## License
 
 MIT
