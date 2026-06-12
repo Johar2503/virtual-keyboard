@@ -115,3 +115,9 @@ hand_landmarker.task            # auto-downloaded on first run (not tracked in g
 ## License
 
 MIT
+
+## Demo
+
+https://github.com/user-attachments/assets/92bf538d-33d4-4389-9fa1-a89be03b62fc
+
+
